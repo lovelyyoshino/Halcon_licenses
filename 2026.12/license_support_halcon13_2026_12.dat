@@ -1,0 +1,10 @@
+###########################################
+# Support License for 12/2026  (ID: DEMO) #
+# Publish by https://www.51halcon.com  #
+###########################################
+LICENSE MVTec_HALCON 13.0 MODULES=fc123bdom VALID=2027-01-01 ID=DEMO \
+        SESSIONS=1 SIGNATURE="C2A2 4B64 B2C6 6512 4634 60AF 0892 061A B6F9 \
+        A28E 7329 5266 E0EF 3857 9055 30D9 60AD 4402 45A2 D675 A81D 072B 63F5 \
+        0527 8EBD F0DF D3AC A0AB 0C6C 9401 2F2F CD05"
+
+

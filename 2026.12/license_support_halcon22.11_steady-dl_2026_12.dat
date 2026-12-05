@@ -1,0 +1,11 @@
+###########################################
+# Support License for 12/2026  (ID: DEMO) #
+# Publish by https://www.51halcon.com  #
+###########################################
+LICENSE MVTec_HALCON 22.11 MODULES=fc123bdomit VALID=2027-01-01 ID=DEMO \
+        SESSIONS=1 INFO="MUST REPLACE A VALID LICENSE (ONLY TEMPORARILY)" \
+        SIGNATURE="7E51 7E5B F2F7 2930 300A 0853 E229 E28C 2947 1224 D1C1 \
+        E419 EFCD 9C30 5599 C8A5 172A D9E5 35F3 28BE 8D53 AD00 2A58 8A07 5DC3 \
+        54F7 A534 4322 3582 FE3C D9DD 470C"
+
+

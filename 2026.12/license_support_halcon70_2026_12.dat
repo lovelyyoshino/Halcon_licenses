@@ -1,0 +1,8 @@
+###########################################
+# Support License for 12/2026  (ID: DEMO) #
+# Publish by https://www.51halcon.com  #
+###########################################
+FEATURE MVTec_Halcon mvtecd 7.0 01-jan-2027 uncounted BF1D045ACEBF4896C9B0 \
+	VENDOR_STRING=511 HOSTID=DEMO ck=59 TS_OK
+
+
